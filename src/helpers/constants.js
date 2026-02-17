@@ -1,0 +1,1 @@
+export const modbApiKey = import.meta.env.VITE_MODB_API_KEY;
